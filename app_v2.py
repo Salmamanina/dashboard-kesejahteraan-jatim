@@ -18,7 +18,7 @@ st.markdown(
     """
 <style>
 .stApp {background:#F5F7FA; color:#1F2937;}
-[data-testid="stSidebar"] {background:#FFFFFF; border-right:1px solid #E5E7EB;}
+[data-testid="stSidebar"] {background:#FFFFFF; color:#1F2937 !important; border-right:1px solid #E5E7EB;}\n[data-testid="stSidebar"] * {color:#1F2937 !important;}
 .hero {background:linear-gradient(120deg,#0B1F3A,#134E6F 70%,#0F7C7A); padding:28px 32px; border-radius:16px; margin-bottom:18px;}
 .hero small {color:#8FE3DC; letter-spacing:3px; font-weight:700;}
 .hero h1 {color:#FFFFFF; margin:6px 0; font-size:2rem; padding:0;}
